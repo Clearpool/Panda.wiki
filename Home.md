@@ -1,4 +1,4 @@
-# Message Framing
+# Multicast Message Framing
 
 --------------------------------------------------------
 | HL |  
