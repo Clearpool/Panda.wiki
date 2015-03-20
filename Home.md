@@ -53,7 +53,8 @@ Possible Values = [1, 32,767]
 
 Defines the number of bytes consumed by the packet payload in bytes.
 
-Defines the length in bytes
 **MSG PAYLOAD- Message Payload**
+_m bytes_
+Type = byte[]
 
 Defines the byte array that needs to be published by the sender.
