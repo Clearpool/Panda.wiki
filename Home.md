@@ -2,16 +2,15 @@
 
 --------------------------------------------------------
 | HL | SR | SEQ# | MSG COUNT | MSG1 TL | MSG1 TOPIC | MSG1 PL | MSG1 PAYLOAD | .... | MSGN TL | MSGN TOPIC | MSGN PL | MSGN PAYLOAD | 
-| 1b | 1b |  8b  |    1b     |   1b    |     n      |   2b    |     m     | .... |   1b    |     n      |    2    |     m     |
 
-**HL - Header Length**
+## **HL - Header Length**
 Size = 1 byte
 Type = byte
 Possible Values = 11
 
 This is used to define length of the header excluding any topic or message information.  We have a header length in case future versions have different header sizes.
 
-**SR - Supports Re-transmission**
+## **SR - Supports Re-transmission**
 _1 byte_
 Type = boolean
 Possible Values = [0 = FALSE, 1 = TRUE]
