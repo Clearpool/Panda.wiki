@@ -5,9 +5,10 @@
 | SR |  
 | SEQ# |  
 | MSG COUNT |  
-| MSG1 TL | MSG1 TOPIC | MSG1 PL | MSG1 PAYLOAD |  
+| MSG 1 TL | MSG 1 TOPIC | MSG 1 PL | MSG 1 PAYLOAD |  
+| MSG 2 TL | MSG 2 TOPIC | MSG 2 PL | MSG 2 PAYLOAD |  
 | .... |  
-| MSGN TL | MSGN TOPIC | MSGN PL | MSGN PAYLOAD |  
+| MSG N TL | MSG N TOPIC | MSG N PL | MSG N PAYLOAD |  
 
 ## **HL - Header Length**
 Size = 1 byte
