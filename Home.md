@@ -7,7 +7,7 @@
 | MSG COUNT |  
 | MSG 1 TL | MSG 1 TOPIC | MSG 1 PL | MSG 1 PAYLOAD |  
 | MSG 2 TL | MSG 2 TOPIC | MSG 2 PL | MSG 2 PAYLOAD |  
-| .... |  
+| ........ | ........... | ........ | ............. |    
 | MSG N TL | MSG N TOPIC | MSG N PL | MSG N PAYLOAD |  
 
 ## **HL - Header Length**
