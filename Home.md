@@ -1,13 +1,13 @@
 # Message Framing
 
 --------------------------------------------------------
-| HL | 
-| SR | 
-| SEQ# | 
-| MSG COUNT | 
-| MSG1 TL | MSG1 TOPIC | MSG1 PL | MSG1 PAYLOAD | 
-| .... | 
-| MSGN TL | MSGN TOPIC | MSGN PL | MSGN PAYLOAD | 
+| HL |  
+| SR |  
+| SEQ# |  
+| MSG COUNT |  
+| MSG1 TL | MSG1 TOPIC | MSG1 PL | MSG1 PAYLOAD |  
+| .... |  
+| MSGN TL | MSGN TOPIC | MSGN PL | MSGN PAYLOAD |  
 
 ## **HL - Header Length**
 Size = 1 byte
