@@ -6,7 +6,7 @@ A reliable multicast protocol
 ## Specification
 [Multicast Message Framing](https://github.com/Clearpool/Panda/wiki/Multicast-Message-Framing)   
 
-## Example: Send a message
+## Example: Send messages
 
 ```
 public class PandaSendExample
@@ -27,7 +27,7 @@ public class PandaSendExample
 }
 ```
 
-## Example: Receive a message
+## Example: Receive messages
 
 ```
 public class PandaReceiveExample implements PandaDataListener
