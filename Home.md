@@ -6,6 +6,7 @@ A reliable multicast protocol
 ## Specification
 [Multicast Message Framing](https://github.com/Clearpool/Panda/wiki/Multicast-Message-Framing)   
 [Sequence Number Management](https://github.com/Clearpool/Panda/wiki/Sequence-Number-Management)   
+[Heartbeats](https://github.com/Clearpool/Panda/wiki/Heartbeats)
 
 ## Example: Send messages
 
